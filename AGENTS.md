@@ -17,7 +17,7 @@ interface:
   exit: {0: written, 2: refused, nothing written}
 settings: [LETTERS_TRUTH, TRUTH_DIR, WORDING_DIRS, REUSED_SIGNED, LETTERS_CARDS_DIR, LETTERS_CLOCK, LETTERS_SCENARIO_CLOCK, LETTERS_LOCAL]
 model_calls: none   # LETTERS_LLM_PROVIDER set -> exit
-used_by: {repo: wetware-hq/ward, layer: endware}
+used_by: {repo: wetwareorg/ward, layer: endware}
 ---
 
 # Agent contract
