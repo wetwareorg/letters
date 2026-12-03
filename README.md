@@ -1,3 +1,7 @@
+> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+>
+> Archived medical-agent prototype; core messaging protocol lives in [`wetwareorg/helix`](https://github.com/wetwareorg/helix) (`msg/1`).
+
 # letters
 
 **Overview.** letters is a local tool that turns a dump of raw medical notes, plus a short brief such as "referral to cardiology", into a plain, professional Markdown letter written for that reader. It works in memory, keeps nothing, and writes only sentences it can trace back to a line in the notes. Agent rules are in [AGENTS.md](AGENTS.md).
